@@ -1,0 +1,13 @@
+[package]
+name = "dir"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+chrono = "0.4.31"
+colored = "2.0.0"
+clap = { version = "4.4.11", features = ["derive"] }
+glob = "0.3.1"
+sysinfo = "0.30" # Aggiunta per lo spazio libero
+termion = "2.0" # Per l'interfaccia interattiva
+unicode-width = "0.1.10"
